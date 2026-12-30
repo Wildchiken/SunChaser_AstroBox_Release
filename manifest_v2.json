@@ -1,0 +1,42 @@
+{
+  "item": {
+    "id": "io.github.wildchiken.sunchaser",
+    "restype": "quick_app",
+    "name": "逐日",
+    "description": "腕上弹幕空战。单指操控，离线可玩，无广告、无内购。\n\n日环电站失守，黑潮舰队的主炮已锁定母星。驾驶白隼，夺回六座阵列。\n\n【单指空战】\n拖动战机，自动开火。让红弹贴着机心白点擦过，即可反击，但别被击中。看准金环穿越火墙，能量满后双击释放大招。\n\n【15 架战机】\n全部可免费试飞，解锁无需额外付费。赤鸢的炮弹贯穿敌机，流星横移时装填导弹，铁幕在前线拦截子弹，双影的僚机从另一侧开火。\n\n【自由改装】\n左右翼分别装配武器，搭配护盾与引擎，用同类备件合成升星。\n\n【18 个战区，96 关】\n从曙光湾一路打到外环。击破双子卫士的一颗卫星，打开防线；决战吞星母舰时，贴弹擦过可让核心伤害短暂翻倍。\n\n【每日追光】\n每天一分钟，战区每日轮换。单局穿过至少 12 个金环，即可获得该战区的徽章。共 6 枚，每枚只领一次。",
+    "preview": [
+      "media/1.webp",
+      "media/2.webp",
+      "media/3.webp",
+      "media/4.webp",
+      "media/5.webp",
+      "media/6.webp"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "Oi",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb11nfc": {
+      "version": "1.6.0",
+      "file_name": "downloads/io.github.wildchiken.sunchaser-1.6.0.release.rpk",
+      "versionCode": 160
+    }
+  },
+  "ext": {
+    "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "kern"
+        }
+      ]
+    }
+  }
+}
